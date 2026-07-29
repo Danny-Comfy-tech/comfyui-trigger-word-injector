@@ -1,0 +1,9 @@
+{
+  "_instructions": "Add LoRA filenames as keys and trigger phrases as values. Use an array when a LoRA needs multiple trigger phrases.",
+  "zy_Shadowheart_K2.safetensors": "Shadowheart",
+  "example_character.safetensors": "exampleCharacter",
+  "styles/example_style.safetensors": [
+    "exampleStyle",
+    "dramatic lighting"
+  ]
+}
